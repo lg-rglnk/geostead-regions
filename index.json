@@ -25,6 +25,17 @@
    "updated": "2026-12-04"
   },
   {
+   "name": "reinerzau",
+   "label": "Reinerzau",
+   "lat": 48.3985,
+   "lon": 8.3686,
+   "radius": 3000,
+   "cells": 14106,
+   "bytes": 623519,
+   "hash": "ba1b34e43b4e7e20",
+   "updated": "2026-12-04"
+  },
+  {
    "name": "stiepel",
    "label": "Stiepel",
    "lat": 51.4213,
