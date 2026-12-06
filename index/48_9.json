@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "attribution": "© OpenStreetMap contributors, ODbL",
+ "regions": [
+  {
+   "name": "holzgerlingen",
+   "label": "Holzgerlingen",
+   "lat": 48.6307,
+   "lon": 9.0242,
+   "radius": 3000,
+   "cells": 14086,
+   "bytes": 637456,
+   "hash": "3701b227de271178",
+   "updated": "2026-12-04"
+  },
+  {
+   "name": "stuttgart",
+   "label": "Stuttgart",
+   "lat": 48.7785,
+   "lon": 9.1797,
+   "radius": 3000,
+   "cells": 14103,
+   "bytes": 669546,
+   "hash": "710851d8be2c1c91",
+   "updated": "2026-12-04"
+  }
+ ]
+}
