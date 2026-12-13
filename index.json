@@ -23,6 +23,17 @@
    "bytes": 629294,
    "hash": "8d0cb2fe7420bbc4",
    "updated": "2026-12-09"
+  },
+  {
+   "name": "rotenberg",
+   "label": "Rötenberg",
+   "lat": 48.3013,
+   "lon": 8.39754,
+   "radius": 3000,
+   "cells": 14066,
+   "bytes": 637557,
+   "hash": "dd0d13b362d9aefd",
+   "updated": "2026-12-13"
   }
  ]
 }
