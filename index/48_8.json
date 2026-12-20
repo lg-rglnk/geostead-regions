@@ -14,6 +14,17 @@
    "updated": "2026-12-13"
   },
   {
+   "name": "ehlenbogen",
+   "label": "Ehlenbogen",
+   "lat": 48.37635,
+   "lon": 8.41298,
+   "radius": 3000,
+   "cells": 14085,
+   "bytes": 629312,
+   "hash": "07f1d373a60c7ebd",
+   "updated": "2026-12-20"
+  },
+  {
    "name": "reinerzau",
    "label": "Reinerzau",
    "lat": 48.3985,
