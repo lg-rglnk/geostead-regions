@@ -9,8 +9,8 @@
    "lon": 8.4027,
    "radius": 3000,
    "cells": 14077,
-   "bytes": 620189,
-   "hash": "a1241a4eabf7bad3",
+   "bytes": 620271,
+   "hash": "12bce13ff30e8fce",
    "updated": "2026-12-21"
   },
   {
@@ -20,8 +20,8 @@
    "lon": 8.41298,
    "radius": 3000,
    "cells": 14085,
-   "bytes": 629440,
-   "hash": "c47a3750839c3d33",
+   "bytes": 629549,
+   "hash": "65e6fcbeb667c01a",
    "updated": "2026-12-21"
   },
   {
@@ -31,8 +31,8 @@
    "lon": 8.3686,
    "radius": 3000,
    "cells": 14106,
-   "bytes": 629589,
-   "hash": "6f64bc045c621c5a",
+   "bytes": 629656,
+   "hash": "40bed4626243439a",
    "updated": "2026-12-21"
   },
   {
@@ -42,8 +42,8 @@
    "lon": 8.44186,
    "radius": 3000,
    "cells": 14100,
-   "bytes": 631710,
-   "hash": "245ef7ffe40d71ef",
+   "bytes": 631702,
+   "hash": "5cd3a2f4bf64a8fe",
    "updated": "2026-12-21"
   },
   {
@@ -53,8 +53,8 @@
    "lon": 8.39754,
    "radius": 3000,
    "cells": 14066,
-   "bytes": 637541,
-   "hash": "f86b9823c0f91efc",
+   "bytes": 637719,
+   "hash": "65797e513b0bb6d7",
    "updated": "2026-12-21"
   }
  ]
