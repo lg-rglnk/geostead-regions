@@ -9,9 +9,9 @@
    "lon": 8.4027,
    "radius": 3000,
    "cells": 14077,
-   "bytes": 620066,
-   "hash": "fa264522503b775f",
-   "updated": "2026-12-13"
+   "bytes": 620189,
+   "hash": "a1241a4eabf7bad3",
+   "updated": "2026-12-21"
   },
   {
    "name": "ehlenbogen",
@@ -20,9 +20,9 @@
    "lon": 8.41298,
    "radius": 3000,
    "cells": 14085,
-   "bytes": 629312,
-   "hash": "07f1d373a60c7ebd",
-   "updated": "2026-12-20"
+   "bytes": 629440,
+   "hash": "c47a3750839c3d33",
+   "updated": "2026-12-21"
   },
   {
    "name": "reinerzau",
@@ -31,9 +31,9 @@
    "lon": 8.3686,
    "radius": 3000,
    "cells": 14106,
-   "bytes": 629294,
-   "hash": "8d0cb2fe7420bbc4",
-   "updated": "2026-12-09"
+   "bytes": 629589,
+   "hash": "6f64bc045c621c5a",
+   "updated": "2026-12-21"
   },
   {
    "name": "rodt",
@@ -42,9 +42,9 @@
    "lon": 8.44186,
    "radius": 3000,
    "cells": 14100,
-   "bytes": 631020,
-   "hash": "25372a0a4909904f",
-   "updated": "2026-12-15"
+   "bytes": 631710,
+   "hash": "245ef7ffe40d71ef",
+   "updated": "2026-12-21"
   },
   {
    "name": "rotenberg",
@@ -53,9 +53,9 @@
    "lon": 8.39754,
    "radius": 3000,
    "cells": 14066,
-   "bytes": 637557,
-   "hash": "dd0d13b362d9aefd",
-   "updated": "2026-12-13"
+   "bytes": 637541,
+   "hash": "f86b9823c0f91efc",
+   "updated": "2026-12-21"
   }
  ]
 }
