@@ -1,12 +1,13 @@
-# Geostead region packs
+# Geostead places
 
-Static region packs for the Geostead prototype, served via GitHub Pages at
+Places from OpenStreetMap for the game Geostead, served via GitHub Pages at
 https://lg-rglnk.github.io/geostead-regions/
 
-- `index.json`: all regions (name, label, center, radius, size, hash, date)
-- `packs/<name>.zip`: `cells.json` (H3 cells, resolution 11, with biome), `shops.json` (named shops), `landmarks.json` (named places)
+- `places/index.json`: format version, date and a checksum per piece
+- `places/10_<x>_<y>.json.gz`: one piece per map tile of zoom 10 with wayside crosses, huts, springs, caves, ruins,
+  mines, power plants and the like, settlements, landmarks, places with a history, and H3 cells on private land
 
-Generated from OpenStreetMap data by the Geostead tools.
+Area so far: Germany.
 
 ## License
 
